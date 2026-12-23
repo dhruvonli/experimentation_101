@@ -55,4 +55,4 @@ python -m pip install -r requirements.txt
 jupyter notebook
 ```
 
-Open a notebook and run its cells from top to bottom. Each notebook is intended to run independently with the dependencies in `requirements.txt`.
+Open a notebook and run its cells from top to bottom. The notebooks import the shared palette and plotting helpers from [`utils/plotting.py`](utils/plotting.py). Their setup searches parent folders for the repository root, so a notebook can be launched from its own folder, but copying a notebook out of this repository will not be fully self-contained.
