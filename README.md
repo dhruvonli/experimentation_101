@@ -31,12 +31,11 @@ A practical learning path for designing, analyzing, and interpreting online expe
 
 - [`12_heterogeneous_effects.ipynb`](05_causal_and_bayesian/12_heterogeneous_effects.ipynb) — Segment interactions, multiple testing, T/X-learners, uplift, and targeting.
 - [`13_quasi_experiments.ipynb`](05_causal_and_bayesian/13_quasi_experiments.ipynb) — DiD, synthetic control, and sharp RDD with assumption checks and failure simulations.
+- [`14_bayesian_ab_testing.ipynb`](05_causal_and_bayesian/14_bayesian_ab_testing.ipynb) — Bayesian conversion and continuous metrics, expected loss, prior sensitivity, and stopping.
 
 ### Case study
 
 - [`15_end_to_end_experiment.ipynb`](06_case_study/15_end_to_end_experiment.ipynb) — A product hypothesis from design and assignment through CUPED analysis and a ship/iterate/stop decision.
-
-Further notebooks on Bayesian testing will be added to the learning path as they are completed.
 
 ## Prerequisites
 
