@@ -13,6 +13,7 @@ A practical learning path for designing, analyzing, and interpreting online expe
 ### Design and power
 
 - [`04_statistical_power.ipynb`](02_design_and_power/04_statistical_power.ipynb) — Sample size, power, MDE, runtime, and allocation.
+- [`05_metrics_and_health_checks.ipynb`](02_design_and_power/05_metrics_and_health_checks.ipynb) — Metric planning, guardrails, A/A calibration, SRM diagnosis, and exposure dilution.
 
 ### Variance reduction and modeling
 
@@ -25,7 +26,7 @@ A practical learning path for designing, analyzing, and interpreting online expe
 - [`09_abn_shared_control.ipynb`](04_advanced_designs/09_abn_shared_control.ipynb) — A/B/n tests with a shared control and multiplicity adjustments.
 - [`10_sequential_testing.ipynb`](04_advanced_designs/10_sequential_testing.ipynb) — Sequential boundaries, always-valid testing, and novelty effects.
 
-Further notebooks on metrics and health checks, interference, heterogeneous effects, quasi-experiments, Bayesian testing, and an end-to-end case study will be added to the learning path as they are completed.
+Further notebooks on interference, heterogeneous effects, quasi-experiments, Bayesian testing, and an end-to-end case study will be added to the learning path as they are completed.
 
 ## Prerequisites
 
